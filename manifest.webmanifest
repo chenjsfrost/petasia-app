@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Petasia",
+  "short_name": "Petasia",
+  "description": "An idle game about what your pets really do when you're not looking.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#150f2e",
+  "theme_color": "#3a2210",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icons/icon-maskable.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+  ]
+}
